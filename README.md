@@ -45,6 +45,9 @@ An interactive **Microsoft Excel** dashboard and data analysis project examining
 - **City & Gender Distribution:** **Cleveland** led in call volume (389 calls: 326 Female, 63 Male), followed by **Columbus** (335 calls: 129 Female, 206 Male) and **Cincinnati** (276 calls: 144 Female, 132 Male). Overall: **599 Female / 401 Male**.
 - **Customer Satisfaction:** **73.5%** of all calls received a rating of **4 (428 calls, 42.8%)** or **5 (307 calls, 30.7%)**, while only 0.9% scored 0 or 1.
 
+## Dashboard Preview
+![Call Centre Dashboard](Call_Centre_Dashboard.png)
+
 ## Note on Viewing the Workbook
 - Open `Call Centre Project.xlsx` in **Microsoft Excel (Microsoft 365)** for full interactive slicer and `XLOOKUP` image support.
 - If cell `rep pivot!F21` displays `#VALUE!`, refresh the slicer selection to a single representative to restore the linked profile image.
